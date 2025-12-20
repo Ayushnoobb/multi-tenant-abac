@@ -1,0 +1,47 @@
+{
+    "name": "@multi-tenant/api",
+    "version": "1.0.0",
+    "scripts": {
+        "dev": "nodemon src/index.ts",
+        "build": "tsc",
+        "start": "node dist/index.js",
+        "test": "npx jest",
+        "prepare": "husky install"
+    },
+    "lint-staged": {
+        "**/*.ts": [
+            "eslint --fix",
+            "jest --bail --findRelatedTests --passWithNoTests"
+        ]
+    },
+    "dependencies": {
+        "cors": "^2.8.5",
+        "dotenv": "^16.3.1",
+        "express": "^4.18.2",
+        "helmet": "^7.1.0",
+        "jsonwebtoken": "^9.0.2",
+        "lru-cache": "^10.1.0",
+        "morgan": "^1.10.0",
+        "pg": "^8.11.3",
+        "pg-hstore": "^2.3.4",
+        "redis": "^4.6.12",
+        "sequelize": "^6.35.0",
+        "socket.io": "^4.7.2",
+        "swagger-jsdoc": "^6.2.8",
+        "swagger-ui-express": "^5.0.1",
+        "winston": "^3.11.0",
+        "zod": "^3.22.4"
+    },
+    "devDependencies": {
+        "@types/cors": "^2.8.17",
+        "@types/express": "^4.17.21",
+        "@types/jest": "^30.0.0",
+        "@types/jsonwebtoken": "^9.0.5",
+        "@types/morgan": "^1.9.9",
+        "@types/pg": "^8.10.9",
+        "@types/sequelize": "^4.28.19",
+        "@types/swagger-jsdoc": "^6.0.4",
+        "jest": "^30.2.0",
+        "ts-jest": "^29.4.6"
+    }
+}
